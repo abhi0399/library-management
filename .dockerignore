@@ -1,0 +1,10 @@
+volumes/
+target/
+.mvn/
+mvnw
+mvnw.cmd
+.git
+.gitignore
+.idea
+*.iml
+*.log
